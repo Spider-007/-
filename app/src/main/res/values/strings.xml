@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Hormuz Minesweeper</string>
+    <string name="new_game">新游戏</string>
+    <string name="mines">地雷</string>
+    <string name="time">时间</string>
+    <string name="easy">简单</string>
+    <string name="medium">中等</string>
+    <string name="hard">困难</string>
+    <string name="win">胜利！</string>
+    <string name="game_over">游戏结束！</string>
+    <string name="ok">确定</string>
+    <string name="you_hit_a_mine">你触发了地雷！</string>
+</resources>
